@@ -1,3 +1,5 @@
+> English version → [SECURITY_EN.md](SECURITY_EN.md)
+
 # Politique de sécurité et signalements sensibles
 
 ## La nature de ce dépôt

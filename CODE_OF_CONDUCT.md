@@ -1,3 +1,5 @@
+> English version → [CODE_OF_CONDUCT_EN.md](CODE_OF_CONDUCT_EN.md)
+
 # Code de conduite
 
 ## Notre engagement
