@@ -41,7 +41,12 @@ d'accord, le désaccord lui-même est une information.
 4. **L'humain arbitre.** Si une information extérieure (recherche web, autre IA)
    contredit ce qu'On-100-K-Lisse a constaté lui-même, c'est son constat qui fait foi —
    la contradiction devient une question à vérifier, pas une correction automatique.
-5. **Chacun son espace, lecture libre.** Chaque IA écrit dans ses propres branches
+5. **Le contrôle de qualité, c'est l'humain.** Aucun résultat produit par une IA n'est
+   accepté tel quel : On-100-K-Lisse le vérifie lui-même avant de l'utiliser. Dès
+   qu'une variable change, elle est revérifiée — une variable à la fois, jamais
+   plusieurs en même temps, pour savoir exactement laquelle cause quoi. Tant qu'un
+   résultat n'a pas passé cette vérification, il reste un brouillon, pas un fait établi.
+6. **Chacun son espace, lecture libre.** Chaque IA écrit dans ses propres branches
    (`ai/<ia>/<projet>`, voir les règles du README) mais peut tout lire : c'est ce qui
    permet la relecture croisée.
 

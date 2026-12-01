@@ -1,3 +1,5 @@
+> English version → [CONTRIBUTING_EN.md](CONTRIBUTING_EN.md)
+
 # Contribuer et me joindre
 
 Bienvenue ici, et merci de t'intéresser à ce dépôt. C'est de la documentation

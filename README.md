@@ -1,3 +1,7 @@
+![Travail-avec-IA](docs/assets/banniere-animee.gif)
+
+> English version → [README_EN.md](README_EN.md)
+
 # travail-avec-ia
 
 **Documentation open source de projets réalisés avec des intelligences artificielles.**

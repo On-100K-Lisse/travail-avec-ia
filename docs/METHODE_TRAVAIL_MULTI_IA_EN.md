@@ -41,7 +41,12 @@ itself is information.
    contradicts what On-100-K-Lisse observed himself, his observation is the
    reference — the contradiction becomes a question to verify, not an automatic
    correction.
-5. **Each in its own space, free reading.** Each AI writes in its own branches
+5. **Quality control is the human.** No result produced by an AI is accepted as-is:
+   On-100-K-Lisse checks it himself before using it. As soon as a variable changes,
+   it is checked again — one variable at a time, never several at once, so it is
+   always clear which one causes what. Until a result has passed this check, it
+   remains a draft, not an established fact.
+6. **Each in its own space, free reading.** Each AI writes in its own branches
    (`ai/<ai>/<project>`, see the README rules) but can read everything: that is what
    makes cross-review possible.
 
