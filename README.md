@@ -2,6 +2,8 @@
 
 > English version → [README_EN.md](README_EN.md)
 
+> 🔬 **En développement — mon propre upscaler.** Je construis actuellement, de zéro, un upscaler maison : voies classiques DLSS (SR) et FSR pleinement utilisables, plus une voie expérimentale DLSS 5 / Neural Rendering sur RTX 40. Rien n'est publié pour l'instant : ce dépôt documente la recherche et les résultats vérifiés, au fur et à mesure. Développé avec mon workflow multi-IA, chaque résultat testé et vérifié par moi.
+
 # travail-avec-ia
 
 **Documentation open source de projets réalisés avec des intelligences artificielles.**
