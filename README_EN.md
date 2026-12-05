@@ -2,6 +2,8 @@
 
 > Version française → [README.md](README.md)
 
+> 🔬 **In development — my own upscaler.** I am currently building, from scratch, a home-grown upscaler: fully usable classic DLSS (SR) and FSR paths, plus an experimental DLSS 5 / Neural Rendering path on RTX 40. Nothing is published yet: this repository documents the research and the verified results as they come. Built with my multi-AI workflow, every result tested and verified by me.
+
 # travail-avec-ia
 
 **Open-source documentation of projects built with artificial intelligence assistants.**
