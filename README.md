@@ -191,15 +191,24 @@ README de `main`** et applique la version actuelle des règles — jamais une ve
 retenue de mémoire d'une session précédente. Si une règle a changé, la nouvelle
 version s'applique immédiatement, y compris au travail déjà en cours.
 
-### Règle 9 — Toute branche doit figurer au tableau de `main`
+### Règle 9 — Toute branche durable doit figurer au tableau de `main`
 
-Quand une IA crée une nouvelle branche, elle doit s'assurer qu'elle apparaît dans le
-tableau des branches du README de `main` (section « Organisation ») : elle l'y ajoute
-elle-même, ou, si elle ne peut pas modifier `main`, elle le signale immédiatement à
-On-100-K-Lisse pour qu'elle soit ajoutée. Une branche absente du tableau est une branche
-que personne ne trouvera à partir de l'accueil — elle doit donc y figurer dès sa
-création, en même temps que ses licences (règle 1). La même vérification vaut pour
-les branches déjà existantes : si une branche n'est pas au tableau, on l'ajoute.
+Quand une IA crée une branche de projet ou une autre branche durable, elle doit
+s'assurer qu'elle apparaît dans le tableau des branches du README de `main` (section
+« Organisation ») : elle l'y ajoute elle-même, ou, si elle ne peut pas modifier `main`,
+elle le signale immédiatement à On-100-K-Lisse pour qu'elle soit ajoutée. Une branche
+durable absente du tableau est une branche que personne ne trouvera à partir de
+l'accueil — elle doit donc y figurer dès sa création, en même temps que ses licences
+(règle 1). La même vérification vaut pour les branches durables déjà existantes : si
+l'une d'elles n'est pas au tableau, on l'ajoute.
+
+Seule exception, et elle est étroite : une branche temporaire créée uniquement pour
+une pull request précise n'a pas à être ajoutée au tableau si elle est signalée
+immédiatement à On-100-K-Lisse, ne sert qu'à cette pull request et est supprimée après
+sa fusion ou sa fermeture. Si elle devient durable, sert à autre chose ou reste après
+la fin de la pull request, l'exception tombe : elle doit être ajoutée au tableau ou
+supprimée. Les licences (règle 1) et toutes les autres règles continuent de s'appliquer
+aussi aux branches temporaires.
 
 ### Règle 10 — Des sections anglaises dédiées et faciles d'accès
 

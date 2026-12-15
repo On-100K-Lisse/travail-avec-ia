@@ -189,15 +189,23 @@ applies the current version of the rules — never a version remembered from a p
 session. If a rule has changed, the new version applies immediately, including to work
 already in progress.
 
-### Rule 9 — Every branch must appear in the `main` table
+### Rule 9 — Every lasting branch must appear in the `main` table
 
-When an AI creates a new branch, it must make sure it appears in the branch table of the
-`main` README ("Organization" section): it adds it itself, or, if it cannot modify
-`main`, it reports it immediately to On-100-K-Lisse so it gets added. A branch missing
-from the table is a branch nobody will find from the home page — it must therefore
-appear there from its creation, at the same time as its licences (rule 1). The same
-check applies to branches that already exist: if a branch is not in the table, it gets
-added.
+When an AI creates a project branch or another lasting branch, it must make sure it
+appears in the branch table of the `main` README ("Organization" section): it adds it
+itself, or, if it cannot modify `main`, it reports it immediately to On-100-K-Lisse so
+it gets added. A lasting branch missing from the table is a branch nobody will find
+from the home page — it must therefore appear there from its creation, at the same time
+as its licences (rule 1). The same check applies to lasting branches that already
+exist: if one of them is not in the table, it gets added.
+
+The only exception is narrow: a temporary branch created solely for a specific pull
+request does not have to be added to the table if it is reported immediately to
+On-100-K-Lisse, is used only for that pull request, and is deleted after it is merged
+or closed. If it becomes a lasting branch, is used for something else, or remains
+after the pull request ends, the exception no longer applies: it must be added to the
+table or deleted. The licences (rule 1) and all the other rules continue to apply to
+temporary branches as well.
 
 ### Rule 10 — Dedicated, easy-to-access English sections
 
